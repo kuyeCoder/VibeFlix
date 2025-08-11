@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeFlix - Movie Discovery App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="enhancements.css">
+    <link rel="stylesheet" href="video-enhancements.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header" id="main-header">
+            <h1 class="app-title" id="app-title">VibeFlix</h1>
+            <p class="app-subtitle">Discover your next favorite movie</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section" id="search-section" role="search">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    class="search-input" 
+                    placeholder="Search for movies..."
+                    autocomplete="off"
+                    aria-label="Search for movies"
+                    role="searchbox"
+                >
+                <button id="search-button" class="search-button" aria-label="Search movies">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Loading Spinner -->
+        <div id="loading-spinner" class="loading-spinner hidden">
+            <div class="spinner"></div>
+            <p>Searching for movies...</p>
+        </div>
+
+        <!-- Error Message -->
+        <div id="error-message" class="error-message hidden">
+            <p>Something went wrong. Please try again.</p>
+        </div>
+
+        <!-- Movies Grid Section -->
+        <section class="movies-section" id="movies-section">
+            <div id="movies-grid" class="movies-grid">
+                <!-- Movie cards will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <!-- Pagination -->
+        <div id="pagination-container" class="pagination-container hidden">
+            <!-- Pagination buttons will be dynamically inserted here -->
+        </div>
+
+        <!-- No Results Message -->
+        <div id="no-results" class="no-results hidden">
+            <h3>No movies found</h3>
+            <p>Try searching with different keywords</p>
+        </div>
+    </div>
+
+    <script src="demo.js"></script>
+    <script src="enhanced-script.js"></script>
+</body>
+</html>
+

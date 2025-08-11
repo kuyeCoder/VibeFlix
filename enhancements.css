@@ -1,0 +1,158 @@
+/* Additional enhancements for VibeFlix */
+
+/* Enhanced focus states for accessibility */
+.search-input:focus {
+    box-shadow: 0 0 0 3px rgba(69, 183, 209, 0.3);
+}
+
+.search-button:focus {
+    outline: 2px solid #45b7d1;
+    outline-offset: 2px;
+}
+
+.movie-card:focus {
+    outline: 2px solid #45b7d1;
+    outline-offset: 4px;
+}
+
+/* Enhanced loading animation */
+.loading-spinner p {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.7; }
+    50% { opacity: 1; }
+}
+
+/* Improved movie card hover effects */
+.movie-card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.movie-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.3), 
+        0 0 30px rgba(69, 183, 209, 0.2),
+        0 0 60px rgba(69, 183, 209, 0.1);
+}
+
+/* Staggered animation for movie cards */
+.movie-card:nth-child(1) { animation-delay: 0.1s; }
+.movie-card:nth-child(2) { animation-delay: 0.2s; }
+.movie-card:nth-child(3) { animation-delay: 0.3s; }
+.movie-card:nth-child(4) { animation-delay: 0.4s; }
+.movie-card:nth-child(5) { animation-delay: 0.5s; }
+.movie-card:nth-child(6) { animation-delay: 0.6s; }
+
+/* Enhanced search container glow */
+.search-container:focus-within {
+    box-shadow: 
+        0 10px 30px rgba(69, 183, 209, 0.3),
+        0 0 40px rgba(69, 183, 209, 0.2);
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Enhanced rating display */
+.movie-rating {
+    background: rgba(255, 215, 0, 0.1);
+    padding: 4px 8px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+/* Improved error message styling */
+.error-message {
+    animation: slideInDown 0.5s ease-out;
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Enhanced no results styling */
+.no-results {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Improved demo notice */
+#demo-notice {
+    animation: slideInRight 0.5s ease-out;
+    box-shadow: 0 10px 30px rgba(255, 193, 7, 0.3);
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Enhanced movie poster loading effect */
+.movie-poster {
+    background: linear-gradient(45deg, #333, #555, #333);
+    background-size: 200% 200%;
+    animation: shimmer 2s ease-in-out infinite;
+}
+
+.movie-poster[src] {
+    animation: none;
+    background: none;
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% -200%; }
+    100% { background-position: 200% 200%; }
+}
+
+/* Improved typography hierarchy */
+.movie-title {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.app-title {
+    text-shadow: 0 4px 8px rgba(255, 107, 107, 0.3);
+}
+
+/* Enhanced mobile responsiveness */
+@media (max-width: 480px) {
+    .movie-card:hover {
+        transform: translateY(-5px) scale(1.01);
+    }
+    
+    .search-container {
+        margin: 0 10px;
+    }
+    
+    #demo-notice {
+        position: fixed;
+        top: 10px;
+        right: 10px;
+        left: 10px;
+        max-width: none;
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+
